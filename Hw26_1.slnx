@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Hw26_1Client/Hw26_1Client.csproj" />
+  <Project Path="Hw26_1Server/Hw26_1Server.csproj" />
+</Solution>
